@@ -15,6 +15,7 @@ public class LinkedList {
     public static Node head;
     public static Node tail;
     public static int size;
+  
 
 
     //===== Add In LinkedList (ADD FIRST) =====
@@ -174,6 +175,10 @@ public class LinkedList {
 
 
 
+
+
+
+
     static void main(String[] args) {
         LinkedList list = new LinkedList();
 
@@ -206,6 +211,29 @@ public class LinkedList {
 
 
 }
+
+
+
+//LinkedList
+//│
+//├── Node             ← NESTED CLASS
+//│   ├── data         ← FIELD
+//│   ├── next         ← FIELD
+//│   └── Node()        ← CONSTRUCTOR
+//│
+//├── addFirst()       ← METHOD
+//├── addLast()        ← METHOD
+//├── add()            ← METHOD
+//├── removeFirst()    ← METHOD
+//├── removeLast()     ← METHOD
+//├── print()          ← METHOD
+//├── itrSearch()      ← METHOD
+//├── recSearch()      ← METHOD
+//├── reverse()        ← METHOD
+//├── isCycle()        ← METHOD
+//└── removeCycle()    ← METHOD
+//
+
 
 
 
